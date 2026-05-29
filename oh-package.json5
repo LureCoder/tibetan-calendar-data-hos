@@ -1,0 +1,12 @@
+{
+  "name": "tibetan-calendar-data",
+  "version": "1.0.0",
+  "description": "藏历数据提供库 - HarmonyOS 版本",
+  "main": "index.ets",
+  "module": "tibetan_calendar_data",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "dynamicDependencies": {}
+}
